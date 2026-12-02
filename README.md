@@ -1,20 +1,20 @@
 <div align="center">
 
 <a href="https://salvagealert.com/datasets?utm_source=github&utm_medium=dataset_readme">
-  <img src="assets/banner.png" alt="SalvageAlert dataset: Copart and IAA salvage auction history, US and Canada, as files you own" width="100%">
+  <img src="assets/banner.png" alt="SalvageAlert dataset: salvage and used-car auction history from Copart, IAA, Japan and Korea, as files you own" width="100%">
 </a>
 
 <br><br>
 
 **The free daily sample of the [SalvageAlert](https://salvagealert.com/?utm_source=github&utm_medium=dataset_readme) salvage auction dataset.**
 
-Every Copart and IAA lot in the US and Canada — vehicle, damage, title, sale date, yard and the bids it made — in one schema
-across four auctions. A fresh slice lands here every day; the full 5.52M-lot history is one click away.
+Salvage and used-car auction lots from the US, Canada, the UK, Germany, Japan and South Korea — vehicle, damage, title, sale date, yard and the bids it made — in one schema
+across nine auction sources. This repository holds a free daily slice (up to 1,000 lots per source per day, the last 30 days); the full 5.52M-lot history is at [salvagealert.com/datasets](https://salvagealert.com/datasets?utm_source=github&utm_medium=dataset_readme).
 
 <br>
 
 [![records](https://img.shields.io/badge/records-5%2C517%2C015-ea580c?style=for-the-badge)](https://salvagealert.com/datasets?utm_source=github&utm_medium=dataset_readme)
-[![auctions](https://img.shields.io/badge/auctions-Copart%20%C2%B7%20IAA%20%C2%B7%20US%20%C2%B7%20CA-0b1a33?style=for-the-badge)](#-coverage)
+[![sources](https://img.shields.io/badge/sources-9%20%C2%B7%206%20countries-0b1a33?style=for-the-badge)](#-coverage)
 [![fields](https://img.shields.io/badge/fields-50-2563eb?style=for-the-badge)](#-fields)
 [![updated](https://img.shields.io/badge/updated-2026--12--01-22c55e?style=for-the-badge)](data)
 [![sample](https://img.shields.io/badge/sample-CC%20BY--NC%204.0-64748b?style=for-the-badge)](LICENSE)
@@ -54,8 +54,8 @@ across four auctions. A fresh slice lands here every day; the full 5.52M-lot his
 <tr>
 <td width="33%" valign="top">
 
-### One schema, four auctions
-Copart USA, Copart Canada, IAA USA and IAA Canada in the same 47 columns. A Copart row and an IAA row join without mapping two feeds.
+### One schema, nine sources
+Copart USA, Copart Canada, IAA USA, IAA Canada, Copart UK, IAA UK, Copart Germany, Japan auctions and Encar Korea in the same 50 columns. A Copart row and an IAA row join without mapping two feeds.
 
 </td>
 <td width="33%" valign="top">
@@ -140,9 +140,9 @@ What SalvageAlert holds today — every row of it available in the [full dataset
 | Copart Germany | `copart_de` | 14,174 | 8,077 | 41 | 2026-06-01 | 10 |
 | Japan auctions | `japan` | 4,058 | 3,382 | 3,140 | 2026-11-16 | 7 |
 | Encar Korea | `korea` | 69,497 | 13,011 | 52,977 | 2026-11-16 | 9 |
-| **All four** | | **5,517,015** | **5,135,394** | **4,852,914** | | |
+| **All sources** | | **5,517,015** | **5,135,394** | **4,852,914** | | |
 
-<sub>IAA USA publishes masked VINs only; Copart publishes them in full. Counts are as of 2026-12-01.</sub>
+<sub>Copart UK, IAA UK and Copart Germany publish masked VINs, so few of their lots carry a full one; Copart USA and Canada publish VINs in full. Counts are as of 2026-12-01.</sub>
 
 <br>
 
@@ -150,11 +150,16 @@ What SalvageAlert holds today — every row of it available in the [full dataset
 
 ```
 data/
-├── copart_us/2026-12-01.csv    one file per auction per day:
-├── copart_ca/2026-12-01.csv    the lots whose sale fell on that day,
-├── iaai_us/2026-12-01.csv      up to 1,000 rows each
-└── iaai_ca/2026-12-01.csv
-schema/fields.json          the schema, machine-readable
+├── copart_us/2026-12-01.csv      one file per source per day:
+├── copart_ca/2026-12-01.csv      the lots whose sale fell on that day,
+├── iaai_us/2026-12-01.csv        up to 1,000 rows each
+├── iaai_ca/2026-12-01.csv
+├── copart_uk/2026-12-01.csv
+├── iaai_uk/2026-12-01.csv
+├── copart_de/2026-12-01.csv
+├── japan/2026-12-01.csv
+└── korea/2026-12-01.csv
+schema/fields.json                the schema, machine-readable
 ```
 
 - **Today:** Copart USA **1,000** · Copart Canada **1,000** · IAA USA **1,000** · IAA Canada **1,000** · Copart UK **1,000** · IAA UK **148** · Copart Germany **430** · Japan auctions **100** · Encar Korea **1,000** — 6,678 rows.
@@ -165,7 +170,7 @@ schema/fields.json          the schema, machine-readable
 
 ## 📚 Fields
 
-50 fields, identical for every auction. Dates are ISO 8601 UTC; prices are in the row's `currency` (USD or CAD).
+50 fields, identical for every auction. Dates are ISO 8601 UTC; prices are in the row's `currency` (USD, CAD, GBP, EUR, JPY and KRW).
 
 <details open>
 <summary><b>Show the 50 fields</b></summary>
@@ -239,8 +244,8 @@ schema/fields.json          the schema, machine-readable
 
 ```
 BMW                    ████████████████████████ 597
-FORD                   ████████████████████████ 588
-TOYOTA                 ███████████████████ 484
+FORD                   ████████████████████████ 589
+TOYOTA                 ███████████████████ 483
 HONDA                  █████████████████ 412
 MERCEDES-BENZ          ████████████████ 390
 CHEVROLET              ██████████████ 350
@@ -254,7 +259,7 @@ HYUNDAI                ████████████ 307
 **Primary damage**
 
 ```
-FRONT END              ████████████████████████ 1789
+FRONT END              ████████████████████████ 1788
 FRONT                  ██████ 483
 SIDE                   █████ 399
 REAR END               █████ 386
@@ -408,7 +413,7 @@ No — the sample is CC BY-NC 4.0, for research and non-commercial use with attr
 <details>
 <summary><b>Is there a live API?</b></summary>
 <br>
-Yes: search, lot detail, VIN history, market stats and webhooks — <a href="https://salvagealert.com/developers?utm_source=github&utm_medium=dataset_readme">salvagealert.com/developers</a>, documented in the <a href="https://github.com/SalvageAlert/SalvageAlert-API-Docs">API docs repository</a>.
+Yes: lot search, lot detail, VIN history, market stats, fee estimates and signed webhooks — <a href="https://salvagealert.com/developers?utm_source=github&utm_medium=dataset_readme">salvagealert.com/developers</a>, documented in the <a href="https://github.com/SalvageAlert/SalvageAlert-API-Docs">API docs repository</a>.
 </details>
 
 <br>
@@ -419,7 +424,7 @@ The sample in this repository is licensed [CC BY-NC 4.0](LICENSE) — free for r
 
 ```bibtex
 @misc{salvagealert_dataset,
-  title  = {SalvageAlert salvage auction dataset: Copart and IAA, US and Canada},
+  title  = {SalvageAlert salvage auction dataset},
   author = {SalvageAlert},
   year   = {2026},
   url    = {https://github.com/SalvageAlert/SalvageAlert-auctions-dataset}
