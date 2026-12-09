@@ -9,14 +9,14 @@
 **The free daily sample of the [SalvageAlert](https://salvagealert.com/?utm_source=github&utm_medium=dataset_readme) salvage auction dataset.**
 
 Salvage and used-car auction lots from the US, Canada, the UK, Germany, Japan and South Korea — vehicle, damage, title, sale date, yard and the bids it made — in one schema
-across nine auction sources. This repository holds a free daily slice (up to 1,000 lots per source per day, the last 30 days); the full 5.63M-lot history is at [salvagealert.com/datasets](https://salvagealert.com/datasets?utm_source=github&utm_medium=dataset_readme).
+across nine auction sources. This repository holds a free daily slice (up to 1,000 lots per source per day, the last 30 days); the full 5.67M-lot history is at [salvagealert.com/datasets](https://salvagealert.com/datasets?utm_source=github&utm_medium=dataset_readme).
 
 <br>
 
-[![records](https://img.shields.io/badge/records-5%2C634%2C086-ea580c?style=for-the-badge)](https://salvagealert.com/datasets?utm_source=github&utm_medium=dataset_readme)
+[![records](https://img.shields.io/badge/records-5%2C666%2C699-ea580c?style=for-the-badge)](https://salvagealert.com/datasets?utm_source=github&utm_medium=dataset_readme)
 [![sources](https://img.shields.io/badge/sources-9%20%C2%B7%206%20countries-0b1a33?style=for-the-badge)](#-coverage)
 [![fields](https://img.shields.io/badge/fields-50-2563eb?style=for-the-badge)](#-fields)
-[![updated](https://img.shields.io/badge/updated-2026--12--07-22c55e?style=for-the-badge)](data)
+[![updated](https://img.shields.io/badge/updated-2026--12--08-22c55e?style=for-the-badge)](data)
 [![sample](https://img.shields.io/badge/sample-CC%20BY--NC%204.0-64748b?style=for-the-badge)](LICENSE)
 
 <br>
@@ -61,13 +61,13 @@ Copart USA, Copart Canada, IAA USA, IAA Canada, Copart UK, IAA UK, Copart German
 <td width="33%" valign="top">
 
 ### Outcomes, not just listings
-**5,219,925** lots that already sold or ended, with the last bid, the retail value and the repair estimate the auction published.
+**5,262,075** lots that already sold or ended, with the last bid, the retail value and the repair estimate the auction published.
 
 </td>
 <td width="33%" valign="top">
 
 ### Full VINs
-**4,917,692** lots carry the complete, unmasked VIN — the key to joining history, recalls and your own records.
+**4,935,422** lots carry the complete, unmasked VIN — the key to joining history, recalls and your own records.
 
 </td>
 </tr>
@@ -100,8 +100,8 @@ From **$0.50 per 1,000 rows**, cheaper as the file grows, paid once. A free 100-
 **1. Grab a day straight from GitHub**
 
 ```bash
-curl -O https://raw.githubusercontent.com/SalvageAlert/SalvageAlert-auctions-dataset/main/data/copart_us/2026-12-07.csv
-curl -O https://raw.githubusercontent.com/SalvageAlert/SalvageAlert-auctions-dataset/main/data/iaai_us/2026-12-07.csv
+curl -O https://raw.githubusercontent.com/SalvageAlert/SalvageAlert-auctions-dataset/main/data/copart_us/2026-12-08.csv
+curl -O https://raw.githubusercontent.com/SalvageAlert/SalvageAlert-auctions-dataset/main/data/iaai_us/2026-12-08.csv
 ```
 
 **2. Load everything in this repository**
@@ -131,18 +131,18 @@ What SalvageAlert holds today — every row of it available in the [full dataset
 
 | Auction | `source` | Lots | Sold or ended | Full VIN | Recorded since | Days here |
 |---|---|---:|---:|---:|---|---:|
-| Copart USA | `copart_us` | 3,200,992 | 3,068,421 | 3,188,353 | 2025-11-21 | 30 |
-| Copart Canada | `copart_ca` | 85,761 | 82,112 | 85,332 | 2025-11-21 | 27 |
-| IAA USA | `iaai_us` | 2,036,587 | 1,832,421 | 1,425,491 | 2025-11-21 | 30 |
-| IAA Canada | `iaai_ca` | 171,664 | 167,133 | 156,480 | 2026-05-27 | 29 |
-| Copart UK | `copart_uk` | 35,075 | 32,386 | 0 | 2026-08-15 | 12 |
-| IAA UK | `iaai_uk` | 7,991 | 6,693 | 0 | 2026-08-23 | 13 |
-| Copart Germany | `copart_de` | 15,023 | 8,792 | 43 | 2026-06-01 | 16 |
-| Japan auctions | `japan` | 5,101 | 4,521 | 4,235 | 2026-11-16 | 11 |
-| Encar Korea | `korea` | 75,892 | 17,446 | 57,758 | 2026-11-16 | 15 |
-| **All sources** | | **5,634,086** | **5,219,925** | **4,917,692** | | |
+| Copart USA | `copart_us` | 3,215,656 | 3,081,188 | 3,202,984 | 2025-11-21 | 30 |
+| Copart Canada | `copart_ca` | 86,133 | 83,446 | 85,704 | 2025-11-21 | 28 |
+| IAA USA | `iaai_us` | 2,048,918 | 1,854,182 | 1,425,434 | 2025-11-21 | 30 |
+| IAA Canada | `iaai_ca` | 173,327 | 168,903 | 157,968 | 2026-05-27 | 29 |
+| Copart UK | `copart_uk` | 35,926 | 33,183 | 0 | 2026-08-15 | 13 |
+| IAA UK | `iaai_uk` | 8,172 | 6,894 | 0 | 2026-08-23 | 14 |
+| Copart Germany | `copart_de` | 15,604 | 8,868 | 44 | 2026-06-01 | 17 |
+| Japan auctions | `japan` | 5,419 | 4,698 | 4,247 | 2026-11-16 | 12 |
+| Encar Korea | `korea` | 77,544 | 20,713 | 59,041 | 2026-11-16 | 16 |
+| **All sources** | | **5,666,699** | **5,262,075** | **4,935,422** | | |
 
-<sub>Copart UK, IAA UK and Copart Germany publish masked VINs, so few of their lots carry a full one; Copart USA and Canada publish VINs in full. Counts are as of 2026-12-07.</sub>
+<sub>Copart UK, IAA UK and Copart Germany publish masked VINs, so few of their lots carry a full one; Copart USA and Canada publish VINs in full. Counts are as of 2026-12-08.</sub>
 
 <br>
 
@@ -150,19 +150,19 @@ What SalvageAlert holds today — every row of it available in the [full dataset
 
 ```
 data/
-├── copart_us/2026-12-07.csv      one file per source per day:
-├── copart_ca/2026-12-07.csv      the lots whose sale fell on that day,
-├── iaai_us/2026-12-07.csv        up to 1,000 rows each
-├── iaai_ca/2026-12-07.csv
-├── copart_uk/2026-12-07.csv
-├── iaai_uk/2026-12-07.csv
-├── copart_de/2026-12-07.csv
-├── japan/2026-12-07.csv
-└── korea/2026-12-07.csv
+├── copart_us/2026-12-08.csv      one file per source per day:
+├── copart_ca/2026-12-08.csv      the lots whose sale fell on that day,
+├── iaai_us/2026-12-08.csv        up to 1,000 rows each
+├── iaai_ca/2026-12-08.csv
+├── copart_uk/2026-12-08.csv
+├── iaai_uk/2026-12-08.csv
+├── copart_de/2026-12-08.csv
+├── japan/2026-12-08.csv
+└── korea/2026-12-08.csv
 schema/fields.json                the schema, machine-readable
 ```
 
-- **Today:** Copart USA **1,000** · Copart Canada **14** · IAA USA **1,000** · IAA Canada **1,000** · Copart UK **1,000** · IAA UK **253** · Copart Germany **285** · Japan auctions **0** · Encar Korea **993** — 5,545 rows.
+- **Today:** Copart USA **1,000** · Copart Canada **1,000** · IAA USA **1,000** · IAA Canada **1,000** · Copart UK **1,000** · IAA UK **203** · Copart Germany **490** · Japan auctions **122** · Encar Korea **957** — 6,772 rows.
 - **Retention:** the last 30 days. Older days live on in the [full dataset](https://salvagealert.com/datasets?utm_source=github&utm_medium=dataset_readme).
 - **Masking:** fields marked 🔒 read `[PREMIUM]`; the VIN keeps its first 11 characters (maker, model, year, plant) and masks the serial. Every paid file carries all of them.
 
@@ -243,14 +243,14 @@ schema/fields.json                the schema, machine-readable
 **Top makes**
 
 ```
-BMW                    ████████████████████████ 548
-FORD                   ███████████████████████ 524
-MERCEDES-BENZ          █████████████████ 398
-TOYOTA                 █████████████████ 380
-HONDA                  █████████████ 296
-NISSAN                 ████████████ 275
-CHEVROLET              ████████████ 275
-VOLKSWAGEN             ██████████ 219
+FORD                   ████████████████████████ 576
+BMW                    ███████████████████████ 563
+TOYOTA                 ██████████████████████ 529
+MERCEDES-BENZ          ██████████████████ 428
+HONDA                  ██████████████████ 422
+NISSAN                 ███████████████ 358
+HYUNDAI                ██████████████ 345
+CHEVROLET              ██████████████ 328
 ```
 
 </td>
@@ -259,14 +259,14 @@ VOLKSWAGEN             ██████████ 219
 **Primary damage**
 
 ```
-FRONT END              ████████████████████████ 1377
-FRONT                  █████████ 506
-REAR END               ████ 258
-SIDE                   ████ 258
-ACCIDENT DAMAGE        ████ 225
-1 INSURED ACCIDENT     ███ 189
-REAR                   ███ 177
-LEFT SIDE              ██ 127
+FRONT END              ████████████████████████ 1799
+FRONT                  ███████ 497
+REAR END               ██████ 431
+SIDE                   █████ 392
+FRONTSCHADEN           ███ 218
+1 INSURED ACCIDENT     ███ 209
+REAR                   ██ 182
+ACCIDENT DAMAGE        ██ 168
 ```
 
 </td>
@@ -277,14 +277,14 @@ LEFT SIDE              ██ 127
 **Title**
 
 ```
-SALVAGE                ████████████████████████ 2275
-REPAIRABLE             █████████ 810
-NONE                   ████████ 758
-CLEAR                  ██ 210
-PARTSONLY              █ 138
-NON-REPAIRABLE         █ 35
-SALVAGE BILLOFSALE     █ 13
-BILL OF SALE           █ 10
+SALVAGE                ████████████████████████ 2738
+NONE                   █████████ 1069
+REPAIRABLE             ██████ 721
+PARTSONLY              ██ 225
+CLEAR                  ██ 223
+NON-REPAIRABLE         █ 91
+BILL OF SALE           █ 48
+SALVAGE BILLOFSALE     █ 37
 ```
 
 </td>
@@ -294,13 +294,13 @@ BILL OF SALE           █ 10
 
 ```
 COPART_US              ████████████████████████ 1000
+COPART_CA              ████████████████████████ 1000
 IAAI_US                ████████████████████████ 1000
 IAAI_CA                ████████████████████████ 1000
 COPART_UK              ████████████████████████ 1000
-KOREA                  ████████████████████████ 993
-COPART_DE              ███████ 285
-IAAI_UK                ██████ 253
-COPART_CA              █ 14
+KOREA                  ███████████████████████ 957
+COPART_DE              ████████████ 490
+IAAI_UK                █████ 203
 ```
 
 </td>
@@ -338,7 +338,7 @@ Where the donor cars for a model sit, how often they come up and what they go fo
 
 ## 💳 Full dataset and pricing
 
-The whole catalogue — **5,634,086 lots** and growing — every field unmasked, filtered to what you need:
+The whole catalogue — **5,666,699 lots** and growing — every field unmasked, filtered to what you need:
 
 1. Open **[salvagealert.com/datasets](https://salvagealert.com/datasets?utm_source=github&utm_medium=dataset_readme)** and pick the auctions, period, makes, years and status.
 2. Watch the row count and the price update; download a **free 100-row preview** of exactly that selection.
